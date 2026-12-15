@@ -1,18 +1,39 @@
-# Hey there! 👋
+# Hey there, I'm Riya! 👋
 
-I'm Riya, a Data Scientist and M.A. Statistics student at Columbia University based in New York.
+🎓 M.A. Statistics @ Columbia University  
+🦈 Incoming AI/Sharks Co-op @ SharkNinja  
+📍 New York → Boston
 
-I enjoy building machine learning systems that solve real-world problems— from predictive models and recommendation systems to LLM-powered applications and AI agents.
+## About Me
 
-Right now I'm working on:
-- Building end-to-end ML projects
-- Exploring LLMs, RAG, and AI agents
-- Learning more about MLOps and scalable ML systems
+I enjoy building at the intersection of **AI, engineering, and business**.
 
-My favorite tools are Python, SQL, PyTorch, scikit-learn, Databricks, Spark, and AWS.
+With a background in statistics and machine learning, my interests have evolved from developing predictive models to building intelligent applications that solve real-world problems.
 
-Most of my repositories are projects I've built while learning, experimenting, and solving interesting problems.
+I'm particularly interested in **Forward Deployed Engineering** — bridging the gap between what AI can do and what businesses actually need.
 
+## What I'm Building & Exploring
+
+- Generative AI and LLM-powered applications
+- AI agents and agentic workflows
+- Retrieval-Augmented Generation (RAG)
+- Enterprise AI and intelligent automation
+- End-to-end ML pipelines and scalable AI deployment
+
+## Tech Stack
+
+- **Languages:** Python, SQL, R
+- **AI & ML:** PyTorch, scikit-learn, LangChain, CrewAI
+- **Cloud & Data:** AWS, Databricks, Apache Spark
+- **Development:** Git, Flask, Streamlit
+
+## Beyond the Notebook
+
+I believe in learning by building, asking better questions, 
+and making complicated things simpler.
+
+My GitHub is a collection of projects, experiments, and ideas 
+that reflect my journey from statistics to AI engineering.
 ### Reach me
 - 💼 LinkedIn: www.linkedin.com/in/riyabangera
 - 📧 Email: riyabangeraa@gmail.com or riyabangera999@gmail.com
